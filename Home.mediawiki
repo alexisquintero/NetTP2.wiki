@@ -5,11 +5,11 @@
 ABM
                   Desktop        Web   
  Usuarios           ✓             ✓    
- Alumnos         
- Especialidades     ✓
- Profesores      
- Planes             ✓
- Materias        
- Comisiones         ✓             
- Cursos          
+ Alumnos            -             -
+ Especialidades     ✓             -
+ Profesores         -             -
+ Planes             ✓             -
+ Materias           -             -
+ Comisiones         ✓             -
+ Cursos             -             -
 
