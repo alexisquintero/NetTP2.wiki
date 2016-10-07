@@ -11,5 +11,5 @@ ABM
  Planes             ✓             -
  Materias           ✓             -
  Comisiones         ✓             -
- Cursos             -             -
+ Cursos             ✓             -
 
