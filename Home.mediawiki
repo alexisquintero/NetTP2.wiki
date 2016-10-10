@@ -7,7 +7,7 @@ ABM
  Usuarios           ✓             ✓    
  Alumnos            ✓             -
  Especialidades     ✓             -
- Profesores         -             -
+ Profesores         ✓             -
  Planes             ✓             -
  Materias           ✓             -
  Comisiones         ✓             -
