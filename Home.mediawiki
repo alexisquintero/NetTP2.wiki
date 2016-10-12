@@ -8,7 +8,7 @@ ABM
  Alumnos            ✓             -
  Especialidades     ✓             -
  Profesores         ✓             -
- Planes             ✓             -
+ Planes             ✓             ✓
  Materias           ✓             -
  Comisiones         ✓             -
  Cursos             ✓             -
