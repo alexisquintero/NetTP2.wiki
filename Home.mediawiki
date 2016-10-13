@@ -10,6 +10,6 @@ ABM
  Profesores         ✓             -
  Planes             ✓             ✓
  Materias           ✓             ✓
- Comisiones         ✓             -
+ Comisiones         ✓             ✓
  Cursos             ✓             -
 
