@@ -5,7 +5,7 @@
 ABM
                   Desktop        Web   
  Usuarios           ✓             ✓    
- Alumnos            ✓             -
+ Alumnos            ✓             ✓
  Especialidades     ✓             ✓
  Profesores         ✓             -
  Planes             ✓             ✓
